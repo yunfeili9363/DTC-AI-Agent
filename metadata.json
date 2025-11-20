@@ -1,0 +1,5 @@
+{
+  "name": "DTC AI Commander",
+  "description": "An all-in-one e-commerce assistant for product research, copywriting, image generation, and video creation using Gemini and Veo models.",
+  "requestFramePermissions": []
+}
